@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://theaayushdev.vercel.app/sitemap-index.xml
+Sitemap: https://www.ayushdev.com.np/sitemap-index.xml
